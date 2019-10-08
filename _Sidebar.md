@@ -1,3 +1,0 @@
-
-# WikiData
-# Requirements
