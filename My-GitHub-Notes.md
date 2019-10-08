@@ -1,4 +1,3 @@
-## My GitHub Notes
 # Commands:
 Init: start repository
 Add & commit
