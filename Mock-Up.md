@@ -19,6 +19,10 @@ Here are the most up to date mock ups:
 
 ![Create Community Post Types](https://user-images.githubusercontent.com/45658854/68402942-376b0b00-018d-11ea-9f86-f10d5c566942.png)
 
+![Create Community Post Types](https://user-images.githubusercontent.com/45658854/68403128-831db480-018d-11ea-876b-0449fc0a6d2e.png)
+![Cancel Editing Community](https://user-images.githubusercontent.com/45658854/68403139-8749d200-018d-11ea-8db5-fd239b60f2b0.png)
+![Delete Image](https://user-images.githubusercontent.com/45658854/68403147-8a44c280-018d-11ea-854b-c9d190a6c53a.png)
+
 ![Cancel Editing Community](https://user-images.githubusercontent.com/45658854/68402956-3c2fbf00-018d-11ea-9f4d-af0fad493b0c.png)
 
 ![Delete Image](https://user-images.githubusercontent.com/45658854/68402966-3fc34600-018d-11ea-98c5-847b8e1b9586.png)
