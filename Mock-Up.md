@@ -15,21 +15,26 @@ Here are the most up to date mock ups:
 
 ![Communities](https://user-images.githubusercontent.com/45658854/68402928-2f12d000-018d-11ea-9496-e7acce9498c2.png)
 
-![Create Community](https://user-images.githubusercontent.com/45658854/68402938-34701a80-018d-11ea-8a18-07d6f068156c.png)
-
-![Create Community Post Types](https://user-images.githubusercontent.com/45658854/68402942-376b0b00-018d-11ea-9f86-f10d5c566942.png)
-
-![Create Community Post Types](https://user-images.githubusercontent.com/45658854/68403128-831db480-018d-11ea-876b-0449fc0a6d2e.png)
-![Cancel Editing Community](https://user-images.githubusercontent.com/45658854/68403139-8749d200-018d-11ea-8db5-fd239b60f2b0.png)
-![Delete Image](https://user-images.githubusercontent.com/45658854/68403147-8a44c280-018d-11ea-854b-c9d190a6c53a.png)
-
-![Cancel Editing Community](https://user-images.githubusercontent.com/45658854/68402956-3c2fbf00-018d-11ea-9f4d-af0fad493b0c.png)
-
-![Delete Image](https://user-images.githubusercontent.com/45658854/68402966-3fc34600-018d-11ea-98c5-847b8e1b9586.png)
-
-![Edit Community Edit Tag](https://user-images.githubusercontent.com/45658854/68402978-43ef6380-018d-11ea-9097-34e2cd23d057.png)
-
-![Edit Community](https://user-images.githubusercontent.com/45658854/68402989-481b8100-018d-11ea-8558-ee34d4f437f6.png)
+![Posts](https://user-images.githubusercontent.com/45658854/68403341-d7289900-018d-11ea-9a39-b09ebb7d55d4.png)
 
 ![My Communities](https://user-images.githubusercontent.com/45658854/68403000-4ce03500-018d-11ea-95aa-da8c33fed275.png)
 
+![My Posts](https://user-images.githubusercontent.com/45658854/68403473-0a6b2800-018e-11ea-848e-93f37f540725.png)
+
+![Create Post](https://user-images.githubusercontent.com/45658854/68403579-37b7d600-018e-11ea-972f-b8897238cb94.png)
+
+![Edit Community](https://user-images.githubusercontent.com/45658854/68403591-3d152080-018e-11ea-920e-4e4b4c0edd9e.png)
+
+![Edit Community Edit Tag](https://user-images.githubusercontent.com/45658854/68403611-41413e00-018e-11ea-9e8b-054b6e376529.png)
+
+![Create Community](https://user-images.githubusercontent.com/45658854/68403627-48684c00-018e-11ea-97eb-0b8fc4387be0.png)
+
+![Create New Post Type](https://user-images.githubusercontent.com/45658854/68403634-4ef6c380-018e-11ea-830d-6e44b21b1b37.png)
+
+![Create Community Post Types](https://user-images.githubusercontent.com/45658854/68403665-5cac4900-018e-11ea-8b58-17edb90bb054.png)
+
+![Upload Image](https://user-images.githubusercontent.com/45658854/68403682-62099380-018e-11ea-8a46-74f99c7d4219.png)
+
+![Delete Image](https://user-images.githubusercontent.com/45658854/68403703-6b92fb80-018e-11ea-87b9-064710c00eda.png)
+
+![Cancel Editing Community](https://user-images.githubusercontent.com/45658854/68403710-6f268280-018e-11ea-83d1-da81337dd56f.png)
