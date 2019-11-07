@@ -16,13 +16,15 @@
 
 3. User shall visit the community sites listed, and see the content, if it is allowed.
 
-   3.1. User shall read the summary content in the community site,
+   3.1. User shall read the description content in the community site,
 
    3.2. User shall join the community site,
 
-   3.3. User shall list the posts in the community site, if he/she joined the community site,
+   3.3. User shall un-join the community site,
+   
+   3.4. User shall list the posts in the community site, if he/she joined the community site and logged in,
 
-   3.4. User shall read the content of the posts,
+   3.5. User shall read the content of the posts, if he/she is logged in.
 
 
 4. User shall create his/her own community site,
@@ -33,17 +35,17 @@
 
    4.3. User shall create a post type and select the controls which he / she wants to be used in the posts of the community site,
 
-      4.3.1. User shall see a screen that allows to add a web control, choose the data type of the web control and enter the data content to be used in the web control.
+      4.3.1. User shall see a screen that allows to choose previously identified fields for post, to enter the title of the field, to choose if the field is required or not.
 
       4.3.2. User shall save the custom post type.
 
-      4.3.3. User shall not edit the custom community type after saved once.
+      4.3.3. User shall not edit the custom post type after saved once.
 
-      4.3.4. User shall create more than one post type for the related community site.
+      4.3.4. User shall create more than one post type for his/her own community site.
 
    4.4. User shall enter a tag and list the related tags coming from WikiData,
 
-   4.5. User shall choose the tags listed in the screen for the community site he / she is creating.
+   4.5. User shall choose a tag listed in the screen for the community site he / she is creating.
 
 5. User shall join a community site,
 
