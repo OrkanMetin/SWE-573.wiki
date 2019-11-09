@@ -29,3 +29,10 @@ Merge feature
 3. Share
 
 Checkout: moves head to the label, updates your working directory.
+
+# How to Add Pictures To Your Wiki
+In order to add pictures to your wiki page in Git Hub, follow these steps for an easy way:
+1. Create a new issue. You dont even need to save it. Just create a new one.
+2. While editing the description, drag and drop any image from your desktop to the text field on Git Hub, the image will be uploaded to Git Hub, and the url of the uploaded picture will be available in the text field.
+3. Copy the url from the issue content,
+4. Paste the the url of the picture to your wiki page and save. Ready !
