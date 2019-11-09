@@ -1,7 +1,7 @@
-In order to view the mock up images of the Purposeful Community Platform (Munity.com):
+In order to view the mock-up images of the Purposeful Community Platform (Munity.com):
 https://balsamiq.cloud/skc2rs4/pw26x62
 
-Here are the most up to date mock ups:
+Here are the most up to date mock-ups:
 
 ![Landing Page](https://user-images.githubusercontent.com/45658854/68402860-0d194d80-018d-11ea-92f2-c628e82baead.png)
 
