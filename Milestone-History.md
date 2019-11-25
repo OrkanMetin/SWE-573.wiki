@@ -25,7 +25,7 @@ Milestone 2: First Prototype: Community_Detail and Community_List
 ![scr01](https://user-images.githubusercontent.com/45658854/69551179-52bb8000-0fad-11ea-9b58-b83808107425.JPG)
 
 **Community Detail Screen**
-![scr01](https://user-images.githubusercontent.com/45658854/69551179-52bb8000-0fad-11ea-9b58-b83808107425.JPG)
+![scr02](https://user-images.githubusercontent.com/45658854/69551186-564f0700-0fad-11ea-8ad2-0b082e94235a.JPG)
 
 **Milestone 3: Complete Login Feature and Start to Develop Post Type Feature**
 **Status:** 0% completed.
