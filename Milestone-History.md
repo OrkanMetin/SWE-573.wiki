@@ -47,6 +47,8 @@
 
 ![scr02](https://user-images.githubusercontent.com/45658854/69551186-564f0700-0fad-11ea-8ad2-0b082e94235a.JPG)
 
+**Screen Shot:**
+![ms02](https://user-images.githubusercontent.com/45658854/69552741-0c1b5500-0fb0-11ea-8602-595d4a720cc5.JPG)
 
 
 ## **Milestone 3: Complete Login Feature and Start to Develop Post Type Feature**
