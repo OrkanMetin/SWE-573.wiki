@@ -1,4 +1,4 @@
-**Milestone 1: Ending The Design and Beginning Prototyping**
+# **Milestone 1: Ending The Design and Beginning Prototyping**
 
 **Status:** 100% completed.
 
@@ -22,7 +22,7 @@
 ![ms01](https://user-images.githubusercontent.com/45658854/69549560-919c0680-0faa-11ea-9aed-458e190f1f56.JPG)
 
 
-**Milestone 2: First Prototype: Community_Detail and Community_List**
+# **Milestone 2: First Prototype: Community_Detail and Community_List**
 
 (This is the first milestone that was presented in the classroom.)
 
@@ -49,7 +49,7 @@
 
 
 
-**Milestone 3: Complete Login Feature and Start to Develop Post Type Feature**
+# **Milestone 3: Complete Login Feature and Start to Develop Post Type Feature**
 
 **Status:** 0% completed.
 
