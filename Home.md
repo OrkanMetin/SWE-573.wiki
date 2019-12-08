@@ -1,4 +1,4 @@
-![logo_munity](https://user-images.githubusercontent.com/45658854/70392554-4b0acb00-19f2-11ea-8fbb-d614e0f9bee9.JPG)
+![logo_munity](https://user-images.githubusercontent.com/45658854/70392583-83aaa480-19f2-11ea-9f39-beea9643c29c.JPG)
 
 
 ![logo](https://user-images.githubusercontent.com/45658854/70050663-8ebf9800-15e0-11ea-820d-5fe7fd0b7637.JPG)
