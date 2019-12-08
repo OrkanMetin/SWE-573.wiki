@@ -1,9 +1,5 @@
 ![logo_munity](https://user-images.githubusercontent.com/45658854/70392583-83aaa480-19f2-11ea-9f39-beea9643c29c.JPG)
 
-
-![logo](https://user-images.githubusercontent.com/45658854/70050663-8ebf9800-15e0-11ea-820d-5fe7fd0b7637.JPG)
-
-
 ### Welcome to the my SWE-573 wiki!
 Munity is developed as Purposeful Community Platform, in which users can create their own community sites, build their own post type templates and enable visitors to share posts through available post types instantly and effortlessly.
 
